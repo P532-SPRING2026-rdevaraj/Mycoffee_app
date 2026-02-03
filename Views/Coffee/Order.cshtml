@@ -1,0 +1,31 @@
+@model MyCoffee.Web.Models.Beverage
+
+@{
+    ViewData["Title"] = "Order Summary";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                <h3 class="mb-3">🧾 Order Summary</h3>
+
+                <p>
+                    <strong>Coffee:</strong><br />
+                    @Model.GetDescription()
+                </p>
+
+                <p>
+                    <strong>Price:</strong><br />
+                    $@Model.Cost()
+                </p>
+
+                <a asp-controller="Coffee"
+                   asp-action="Index"
+                   class="btn btn-success mt-3">
+                    Order Another Coffee ☕
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
