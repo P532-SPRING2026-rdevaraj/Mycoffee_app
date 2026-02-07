@@ -6,7 +6,7 @@ namespace MyCoffee.Web.Models
     {
         public DarkRoast()
         {
-            description = "Dark Roast Coffee";
+            Description = "Dark Roast Coffee";
         }
 
         public override double Cost()

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyCoffee.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8534aa4985fe1b4f24fffe9a13a458697ef29e53")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyCoffee.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyCoffee.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -31,3 +31,4 @@
 /Users/rohithgowdadevaraju/Desktop/OOSD/CoffeeOrderingSystem/MyCoffee.Web/obj/Debug/net8.0/MyCoffee.Web.pdb
 /Users/rohithgowdadevaraju/Desktop/OOSD/CoffeeOrderingSystem/MyCoffee.Web/obj/Debug/net8.0/MyCoffee.Web.genruntimeconfig.cache
 /Users/rohithgowdadevaraju/Desktop/OOSD/CoffeeOrderingSystem/MyCoffee.Web/obj/Debug/net8.0/ref/MyCoffee.Web.dll
+/Users/rohithgowdadevaraju/Desktop/OOSD/CoffeeOrderingSystem/MyCoffee.Web/obj/Debug/net8.0/MyCoffee.Web.sourcelink.json

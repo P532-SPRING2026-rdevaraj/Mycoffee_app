@@ -2,11 +2,11 @@ namespace MyCoffee.Web.Models
 {
     public abstract class Beverage
     {
-        protected string description = "Unknown Beverage";
+        public virtual string Description { get; protected set; } = "Unknown Beverage";
 
-        public string GetDescription()
+        public virtual string GetDescription()
         {
-            return description;
+            return Description;
         }
 
         public abstract double Cost();

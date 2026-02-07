@@ -1,0 +1,19 @@
+@model MyCoffee.Web.Models.Beverage
+
+<h3 class="text-center">🧾 Order Summary</h3>
+
+<div class="card mt-4">
+    <div class="card-body text-center">
+        <p><strong>Item:</strong></p>
+        <p>@Model.GetDescription()</p>
+
+        <p><strong>Total Cost:</strong></p>
+        <h4 class="text-primary">$@Model.Cost()</h4>
+
+        <a asp-controller="Coffee"
+           asp-action="Index"
+           class="btn btn-primary mt-3">
+            Order Another Coffee
+        </a>
+    </div>
+</div>
