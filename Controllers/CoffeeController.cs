@@ -19,6 +19,7 @@ namespace MyCoffee.Web.Controllers
             return View(coffees);
         }
 
+        [HttpGet]
         public IActionResult Order(string type)
         {
             Beverage beverage = type switch
@@ -35,5 +36,27 @@ namespace MyCoffee.Web.Controllers
 
             return View(beverage);
         }
+
+        [HttpPost]
+        public IActionResult Order(string type, List<string> condiments)
+        {
+            Beverage beverage = type switch
+            {
+                "HouseBlend" => new HouseBlend(),
+                "DarkRoast" => new DarkRoast(),
+                "Decaf" => new Decaf(),
+                "Espresso" => new Espresso(),
+                _ => null
+            };
+
+            if (beverage == null)
+                return RedirectToAction("Index");
+
+            if (condiments != null)
+                beverage.Condiments.AddRange(condiments);
+
+            return View("Summary", beverage);
+        }
+
     }
 }

@@ -1,31 +1,35 @@
 @model MyCoffee.Web.Models.Beverage
 
-@{
-    ViewData["Title"] = "Order Summary";
-}
+<h3 class="text-center mb-4">☕ Customize Your Coffee</h3>
 
-<div class="row justify-content-center">
-    <div class="col-md-6">
-        <div class="card shadow">
-            <div class="card-body text-center">
-                <h3 class="mb-3">🧾 Order Summary</h3>
+<form asp-action="Order" method="post">
+    <input type="hidden" name="type" value="@Model.GetType().Name" />
 
-                <p>
-                    <strong>Coffee:</strong><br />
-                    @Model.GetDescription()
-                </p>
+    <h5>@Model.GetDescription()</h5>
+    <p>Base Price: <strong>$@Model.Cost()</strong></p>
 
-                <p>
-                    <strong>Price:</strong><br />
-                    $@Model.Cost()
-                </p>
+    <hr />
 
-                <a asp-controller="Coffee"
-                   asp-action="Index"
-                   class="btn btn-success mt-3">
-                    Order Another Coffee ☕
-                </a>
-            </div>
-        </div>
+    <h5>Add Condiments:</h5>
+
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" name="condiments" value="Sugar" />
+        <label class="form-check-label">Sugar (+$0.25)</label>
     </div>
-</div>
+
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" name="condiments" value="Milk" />
+        <label class="form-check-label">Milk (+$0.50)</label>
+    </div>
+
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" name="condiments" value="Whip" />
+        <label class="form-check-label">Whip (+$0.75)</label>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Place Order
+    </button>
+</form>
